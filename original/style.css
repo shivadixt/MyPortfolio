@@ -2504,42 +2504,6 @@ td a:hover {
 }
 
 /* --- GitHub Contribution Activity Section (Original Simple Theme) --- */
-.github-section-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-end;
-    flex-wrap: wrap;
-    gap: 14px;
-    margin-bottom: 18px;
-}
-
-.github-section-header .section-header {
-    margin-bottom: 0;
-}
-
-.github-profile-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 8px 16px;
-    border-radius: 9999px;
-    background-color: #18181b;
-    color: #ffffff !important;
-    text-decoration: none !important;
-    font-size: 13px;
-    font-weight: 600;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    transition: all 0.2s cubic-bezier(0.2, 0, 0.2, 1);
-    white-space: nowrap;
-}
-
-.github-profile-pill:hover {
-    background-color: #27272a;
-    transform: translateY(-2px);
-    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
-}
-
 .gh-original-stats {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -2551,18 +2515,22 @@ td a:hover {
     background-color: #faf7f2;
     border: 1px solid rgba(0, 0, 0, 0.08);
     border-radius: 14px;
-    padding: 12px 14px;
+    padding: 14px 12px;
     display: flex;
     flex-direction: column;
-    gap: 2px;
+    align-items: center;
+    text-align: center;
+    gap: 4px;
+    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    line-height: 1.3;
 }
 
 .gh-original-stat-val {
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: 24px;
+    font-size: 26px;
     font-weight: 800;
     color: rgb(2, 2, 119);
-    line-height: 1.15;
+    line-height: 1.1;
 }
 
 .gh-original-stat-lbl {
@@ -2572,14 +2540,16 @@ td a:hover {
 }
 
 .gh-original-card {
-    background-color: #0d1117;
-    color: #e6edf3;
-    border: 1px solid #30363d;
+    background-color: #ffffff;
+    color: #1f2937;
+    border: 1px solid rgba(0, 0, 0, 0.09);
     border-radius: 16px;
     padding: 18px 20px;
-    box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.18);
+    box-shadow: 0 6px 20px -4px rgba(0, 0, 0, 0.05);
     min-inline-size: 0;
     max-width: 100%;
+    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+    line-height: 1.3;
 }
 
 .gh-original-card .gh-card-topbar {
@@ -2590,38 +2560,49 @@ td a:hover {
     gap: 10px;
     padding-bottom: 12px;
     margin-bottom: 14px;
-    border-bottom: 1px solid #21262d;
-    font-size: 12.5px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+    font-size: 13px;
     font-weight: 600;
-    color: #c9d1d9;
+    color: #111827;
 }
 
-.gh-card-title-row {
+.gh-card-profile-link {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
+    color: rgb(2, 2, 119);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13.5px;
+    transition: opacity 0.15s ease;
+}
+
+.gh-card-profile-link:hover {
+    opacity: 0.78;
+    text-decoration: underline;
 }
 
 .gh-live-badge {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 9999px;
-    background-color: #161b22;
-    border: 1px solid #30363d;
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
     font-family: 'JetBrains Mono', monospace;
     font-size: 10.5px;
     font-weight: 600;
-    color: #8b949e;
+    color: #166534;
+    line-height: 1;
 }
 
 .gh-live-dot {
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background-color: #39d353;
-    box-shadow: 0 0 6px #39d353;
+    background-color: #16a34a;
+    box-shadow: 0 0 6px rgba(22, 163, 74, 0.55);
     flex-shrink: 0;
 }
 
@@ -2652,8 +2633,10 @@ td a:hover {
     gap: 3px;
     align-items: end;
     font-size: 11px;
-    color: #8b949e;
-    height: 15px;
+    font-weight: 600;
+    color: #6b7280;
+    line-height: 1;
+    height: 14px;
 }
 
 .gh-month-label {
@@ -2666,7 +2649,15 @@ td a:hover {
     grid-template-rows: repeat(7, 1fr);
     gap: 3px;
     font-size: 10.5px;
-    color: #8b949e;
+    font-weight: 600;
+    color: #6b7280;
+    line-height: 1;
+    align-items: center;
+}
+
+.gh-weekdays-col span {
+    line-height: 1;
+    display: flex;
     align-items: center;
 }
 
@@ -2690,24 +2681,24 @@ td a:hover {
     width: 100%;
     aspect-ratio: 1 / 1;
     padding: 0;
-    border-radius: 2px;
-    border: 1px solid rgba(255, 255, 255, 0.04);
-    background-color: #161b22;
+    border-radius: 3px;
+    border: 1px solid rgba(27, 31, 36, 0.06);
+    background-color: #ebedf0;
     cursor: pointer;
     transition: transform 0.12s ease, outline-color 0.12s ease;
 }
 
-.gh-day-cell[data-level="0"] { background-color: #161b22; }
-.gh-day-cell[data-level="1"] { background-color: #0e4429; }
-.gh-day-cell[data-level="2"] { background-color: #006d32; }
-.gh-day-cell[data-level="3"] { background-color: #26a641; }
-.gh-day-cell[data-level="4"] { background-color: #39d353; }
+.gh-day-cell[data-level="0"] { background-color: #ebedf0; }
+.gh-day-cell[data-level="1"] { background-color: #9be9a8; }
+.gh-day-cell[data-level="2"] { background-color: #40c463; }
+.gh-day-cell[data-level="3"] { background-color: #30a14e; }
+.gh-day-cell[data-level="4"] { background-color: #216e39; }
 
 .gh-day-cell:hover,
 .gh-day-cell:focus-visible,
 .gh-day-cell.is-selected {
     transform: scale(1.22);
-    outline: 1.5px solid #e6edf3;
+    outline: 2px solid rgb(2, 2, 119);
     z-index: 3;
     position: relative;
 }
@@ -2715,14 +2706,16 @@ td a:hover {
 .gh-floating-tooltip {
     position: absolute;
     transform: translate(-50%, calc(-100% - 8px));
-    background-color: #24292f;
+    background-color: #18181b;
     color: #ffffff;
-    border: 1px solid #444c56;
-    border-radius: 6px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.22);
+    font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
     font-size: 11.5px;
-    font-weight: 500;
-    padding: 5px 10px;
+    font-weight: 600;
+    line-height: 1.3;
+    padding: 6px 10px;
     white-space: nowrap;
     pointer-events: none;
     opacity: 0;
@@ -2742,48 +2735,46 @@ td a:hover {
     gap: 10px;
     padding-top: 12px;
     margin-top: 10px;
-    border-top: 1px solid #21262d;
-    font-size: 11.5px;
-    color: #8b949e;
+    border-top: 1px solid rgba(0, 0, 0, 0.07);
+    font-size: 12px;
+    color: #6b7280;
+    line-height: 1.3;
 }
 
 .gh-readout-text {
-    color: #c9d1d9;
-    font-weight: 500;
+    color: #374151;
+    font-weight: 600;
 }
 
 .gh-legend-group {
     display: inline-flex;
     align-items: center;
     gap: 4px;
+    font-weight: 500;
 }
 
 .gh-legend-cell {
     display: inline-block;
     width: 11px;
     height: 11px;
-    border-radius: 2px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 3px;
+    border: 1px solid rgba(27, 31, 36, 0.08);
 }
 
-.gh-legend-cell[data-level="0"] { background-color: #161b22; }
-.gh-legend-cell[data-level="1"] { background-color: #0e4429; }
-.gh-legend-cell[data-level="2"] { background-color: #006d32; }
-.gh-legend-cell[data-level="3"] { background-color: #26a641; }
-.gh-legend-cell[data-level="4"] { background-color: #39d353; }
+.gh-legend-cell[data-level="0"] { background-color: #ebedf0; }
+.gh-legend-cell[data-level="1"] { background-color: #9be9a8; }
+.gh-legend-cell[data-level="2"] { background-color: #40c463; }
+.gh-legend-cell[data-level="3"] { background-color: #30a14e; }
+.gh-legend-cell[data-level="4"] { background-color: #216e39; }
 
 @media (max-width: 768px) {
-    .github-section-header {
-        align-items: flex-start;
-    }
-
     .gh-original-stats {
         grid-template-columns: repeat(2, 1fr);
         gap: 8px;
     }
 
     .gh-original-stat-pill {
-        padding: 10px 12px;
+        padding: 10px 10px;
         border-radius: 12px;
     }
 
