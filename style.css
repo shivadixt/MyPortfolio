@@ -235,6 +235,43 @@ img, svg, video, canvas {
 .theme-btn-ochre { background-color: var(--bauhaus-ochre); }
 .theme-btn-charcoal { background-color: var(--bauhaus-charcoal); }
 
+/* --- Bauhaus GitHub Sponsor Button --- */
+.bauhaus-sponsor-btn {
+    gap: 7px;
+    background-color: var(--bauhaus-white);
+}
+
+.bauhaus-sponsor-btn .sponsor-heart-icon {
+    color: #db2777;
+    flex-shrink: 0;
+    transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.bauhaus-sponsor-btn:hover .sponsor-heart-icon {
+    color: #f472b6;
+    transform: scale(1.15);
+}
+
+.contact-sponsor-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border: 2px dashed var(--border-color);
+    background-color: var(--bauhaus-white);
+    margin-bottom: 20px;
+}
+
+.sponsor-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+}
+
 /* --- HERO SECTION: Pure Bauhaus Constructivism --- */
 .hero-editorial-section {
     position: relative;
@@ -822,6 +859,251 @@ img, svg, video, canvas {
     line-height: 1.6;
     color: var(--text-secondary);
 }
+
+/* --- SECTION 02: GITHUB CONTRIBUTION MATRIX (Bauhaus Telemetry) --- */
+.gh-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.gh-stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border: 2px solid var(--bauhaus-black);
+    background-color: var(--bauhaus-paper);
+    margin-bottom: 24px;
+    box-shadow: 4px 4px 0px var(--bauhaus-black);
+}
+
+.gh-stat-cell {
+    padding: 16px 18px;
+    border-right: 2px solid var(--bauhaus-black);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.gh-stat-cell:last-child {
+    border-right: none;
+}
+
+.gh-stat-value {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--accent-color);
+    margin-bottom: 4px;
+}
+
+.gh-stat-label {
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+}
+
+.gh-bauhaus-card {
+    background-color: #121212;
+    color: #f4f4f5;
+    border: 2px solid var(--bauhaus-black);
+    box-shadow: 6px 6px 0px var(--bauhaus-black);
+    padding: 20px 22px;
+    min-inline-size: 0;
+    max-width: 100%;
+}
+
+.gh-bauhaus-card .gh-card-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #2b2b2b;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #d4d4d8;
+}
+
+.gh-card-title-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.gh-live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    background-color: #1f1f1f;
+    border: 1px solid #383838;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #e4e4e7;
+}
+
+.gh-board-inner {
+    position: relative;
+    min-inline-size: 0;
+}
+
+.gh-calendar-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 6px;
+}
+
+.gh-calendar-layout {
+    display: grid;
+    grid-template-columns: 30px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 8px 8px;
+    min-width: 680px;
+}
+
+.gh-months-row {
+    display: grid;
+    grid-template-columns: repeat(var(--gh-weeks, 53), minmax(10px, 1fr));
+    gap: 3px;
+    align-items: end;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 600;
+    color: #a1a1aa;
+    height: 15px;
+}
+
+.gh-month-label {
+    white-space: nowrap;
+    line-height: 1;
+}
+
+.gh-weekdays-col {
+    display: grid;
+    grid-template-rows: repeat(7, 1fr);
+    gap: 3px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: #a1a1aa;
+    align-items: center;
+}
+
+.gh-days-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(7, 1fr);
+    grid-template-columns: repeat(var(--gh-weeks, 53), minmax(10px, 1fr));
+    gap: 3px;
+}
+
+.gh-day-spacer {
+    display: block;
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    visibility: hidden;
+}
+
+.gh-day-cell {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    padding: 0;
+    border-radius: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background-color: #1c2128;
+    cursor: pointer;
+    transition: transform 0.12s ease, border-color 0.12s ease;
+}
+
+.gh-day-cell[data-level="0"] { background-color: #1c2128; }
+.gh-day-cell[data-level="1"] { background-color: #0e4429; border-color: rgba(57, 211, 83, 0.16); }
+.gh-day-cell[data-level="2"] { background-color: #006d32; border-color: rgba(57, 211, 83, 0.25); }
+.gh-day-cell[data-level="3"] { background-color: #26a641; border-color: rgba(57, 211, 83, 0.35); }
+.gh-day-cell[data-level="4"] { background-color: #39d353; border-color: rgba(255, 255, 255, 0.35); }
+
+.gh-day-cell:hover,
+.gh-day-cell:focus-visible,
+.gh-day-cell.is-selected {
+    transform: scale(1.22);
+    border-color: var(--accent-color);
+    outline: 1px solid #ffffff;
+    z-index: 3;
+    position: relative;
+}
+
+.gh-floating-tooltip {
+    position: absolute;
+    transform: translate(-50%, calc(-100% - 8px));
+    background-color: var(--bauhaus-black);
+    color: #ffffff;
+    border: 1px solid var(--accent-color);
+    box-shadow: 3px 3px 0px var(--accent-color);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 5px 10px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.12s ease;
+    z-index: 20;
+}
+
+.gh-floating-tooltip.visible {
+    opacity: 1;
+}
+
+.gh-bauhaus-card .gh-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 14px;
+    margin-top: 12px;
+    border-top: 1px dashed #2e2e2e;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: #a1a1aa;
+}
+
+.gh-readout-text {
+    color: #e4e4e7;
+    font-weight: 600;
+}
+
+.gh-legend-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.gh-legend-cell {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 1px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.gh-legend-cell[data-level="0"] { background-color: #1c2128; }
+.gh-legend-cell[data-level="1"] { background-color: #0e4429; }
+.gh-legend-cell[data-level="2"] { background-color: #006d32; }
+.gh-legend-cell[data-level="3"] { background-color: #26a641; }
+.gh-legend-cell[data-level="4"] { background-color: #39d353; }
 
 /* --- SECTION 03: MODULE OVERVIEW (Dark Section - Reference 1) --- */
 .dark-editorial-section {
@@ -1870,6 +2152,49 @@ img, svg, video, canvas {
         font-size: 17px;
     }
 
+    /* Section 02: GitHub Activity Mobile */
+    .gh-header-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .gh-stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+        box-shadow: 4px 4px 0px var(--bauhaus-black);
+    }
+
+    .gh-stat-cell {
+        padding: 12px 12px;
+    }
+
+    .gh-stat-cell:nth-child(1),
+    .gh-stat-cell:nth-child(2) {
+        border-bottom: 2px solid var(--bauhaus-black);
+    }
+
+    .gh-stat-cell:nth-child(2),
+    .gh-stat-cell:nth-child(4) {
+        border-right: none;
+    }
+
+    .gh-stat-value {
+        font-size: 22px;
+    }
+
+    .gh-bauhaus-card {
+        padding: 14px 12px;
+        box-shadow: 4px 4px 0px var(--bauhaus-black);
+    }
+
+    .gh-floating-tooltip {
+        display: none;
+    }
+
+    .gh-bauhaus-card .gh-card-footer {
+        font-size: 10px;
+    }
+
     .step-description-text {
         font-size: 13.5px;
     }
@@ -2014,6 +2339,12 @@ img, svg, video, canvas {
         font-size: 12px;
         padding: 10px 12px;
         word-break: break-all;
+    }
+
+    .contact-sponsor-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
     }
 
     .bauhaus-input {
